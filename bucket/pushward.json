@@ -1,19 +1,19 @@
 {
-    "version": "1.21.0",
+    "version": "1.22.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mac-lucky/pushward-cli/releases/download/v1.21.0/pushward_1.21.0_windows_amd64.zip",
+            "url": "https://github.com/mac-lucky/pushward-cli/releases/download/v1.22.0/pushward_1.22.0_windows_amd64.zip",
             "bin": [
                 "pushward.exe"
             ],
-            "hash": "d42dc03e6c0823b3c9ad1b9dafa13140346c2574678e7a37654c249c254111fc"
+            "hash": "b59531f0e609682388c5b179c9e5c832feb26287b74a2506c5693f804ee746c6"
         },
         "arm64": {
-            "url": "https://github.com/mac-lucky/pushward-cli/releases/download/v1.21.0/pushward_1.21.0_windows_arm64.zip",
+            "url": "https://github.com/mac-lucky/pushward-cli/releases/download/v1.22.0/pushward_1.22.0_windows_arm64.zip",
             "bin": [
                 "pushward.exe"
             ],
-            "hash": "bd4592987f6f57587c9efba8d54feea893e68f65cb2c1293af2566dece2c6c7c"
+            "hash": "367a754cbb6d3de0a9774a032b2182703bb549837779e41c8225b4f399f0e1d4"
         }
     },
     "homepage": "https://github.com/mac-lucky/pushward-cli",
